@@ -1,0 +1,191 @@
+.nav-link{
+    color: whitesmoke;
+    font-size: 20px;
+    
+}
+
+nav {
+    position: absolute;
+    bottom: 500px;
+}
+
+/* #navMenu{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    
+} */
+/* .navbar-brand{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    
+} */
+.navbar-nav{
+    margin: auto;
+    
+}
+.navbarcontainer{
+    position: absolute;
+    top:0px;
+}
+.nav-item{
+    padding-left: 10px;
+
+    
+}
+
+.navbar-toggler-icon {
+    width: 20px;   /* default is 30px */
+    height: 20px;
+    
+    
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+   color: pink !important;
+}
+
+.active {
+    color: pink !important;
+    font-weight: bold;
+}
+
+/* brand icon */
+ span {
+    font-size: 35px;
+    color: powderblue;
+    font-weight: 900;
+}
+
+.navbar-brand {
+    color: pink !important;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+/* background image */
+.bg-image {
+    background-image: url("bgimage.webp");
+    background-size: cover;
+    background-position: center;
+ height: 500px;
+    position: relative;
+ width: 100%;
+    filter: blur(3px);
+   
+   
+   
+}
+
+/* container text */
+/* .header-content {
+    position: absolute;
+    bottom:200px;
+    left: 100px;
+    
+} */
+
+
+
+
+/* .container Button {
+    margin-left: 40%;
+    font-size: 15px;
+    width: 150px;
+    height: 35px;
+    border-radius: 20px;
+    background-color: rgb(231, 199, 231);
+    border: 1px solid transparent;
+} */
+
+/* Flavours */
+#main h1 {
+    text-align: center;
+    color: black;
+}
+
+#main span {
+    color: purple;
+    font-weight: 900;
+}
+
+
+.flavour {
+    /* display: inline-block; */
+    /* margin-left: 10px; */
+    border: 1px solid transparent;
+   
+    
+}
+.flavour-card{
+ border-radius: 15px;
+}
+.flavour p {
+    text-align: center;
+    font-size: 20px;
+    color: Black;
+}
+
+.hide {
+    display: none;
+}
+
+.flavour:hover .hide {
+    transform: scale(1.1);
+    display: block;
+}
+
+.flavour Button {
+    background-color: pink;
+    color: black;
+    margin: 0 0 25px 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    padding: 5px;
+}
+
+
+/* #categories {
+    margin-top: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} */
+
+/* #categories h2 {
+    text-align: center;
+    font-size: 25px;
+    color: green;
+} */
+
+/* #categories p {
+    text-align: center;
+    font-size: 35px;
+    color: purple;
+} */
+
+.popular-categories img {
+     /* border-radius: 50px; */
+    height: 150px;
+    width: 150px;
+    /* margin-left: 30px; */
+}
+
+
+.popular-categories img:hover {
+    transform: rotateZ(20deg);
+}
+
+.seller img {
+    /* width: 350px; */
+    height: 150px;
+    
+}
+
+.seller img:hover {
+    transform: scale(1.1);
+}
+
+
+

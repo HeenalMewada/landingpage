@@ -1,0 +1,75 @@
+body {
+    background-image: linear-gradient(to left,pink,rgb(225, 225, 245));
+    height:auto;
+}
+
+
+
+.navbar {
+    display: inline;
+    width: 100%;
+    margin: 0;
+    
+   
+}
+
+.logo {
+margin-right: 25%;
+padding-left: 5%;
+}
+
+
+.navbar a {
+    
+    padding-left:25px;
+    font-size: 20px;
+    padding-right: 10px;
+    text-decoration: none;
+    color: black;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+    
+    
+}
+
+a:hover {
+    text-decoration: underline;
+  
+   
+}
+
+
+.container img {
+    float:right;
+    position:relative;
+    width:35%;
+    margin-top: 5%;
+    border-radius: 100%;
+    margin-right: 5%;
+    
+   
+}
+
+.contain p {
+    position: absolute;
+    bottom: 300px;
+    left: 16px;
+    margin-left: 20px;
+    height:150px;
+    font-size:35px;
+    border-radius: 15px;
+    color:black;
+    font-weight: 900;
+}
+
+
+ Button {
+   margin-top:20%;
+   margin-left:2%;
+   height:30px;
+   border-radius: 5px;
+   background-color: rgb(151, 119, 182);
+   font-size: 20px;
+ }
+
+ 
